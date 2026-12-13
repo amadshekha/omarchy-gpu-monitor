@@ -16,7 +16,7 @@ How it will look on your screen:
 
 ## Features
 
-- **Live Bar Readout**: Displays GPU utilization percentage and temperature (`󰢮 87% 73°C`), with optional VRAM percentage and vertical bar support.
+- **Live Bar Readout**: Displays GPU utilization percentage and temperature (`󰢮 0% 43°C`), with optional VRAM percentage and vertical bar support.
 - **Thermal Alerts**: Highlights the bar indicator in the theme's urgent color when temperature reaches the configured hot threshold (default `85°C`).
 - **Detailed Popup Card**: Click the bar widget to view:
   - Per-GPU load & temperature bars, VRAM usage (`GB`), power draw (`W`), core clock (`MHz`), fan `%`, and P-state.
