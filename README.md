@@ -4,7 +4,8 @@ An [Omarchy Linux ](https://omarchy.org) shell bar widget for tracking GPU utili
 
 How it will look on your screen:
 
-<img width="105" height="39" alt="screenshot-2026-12-13_17-03-04" src="https://github.com/user-attachments/assets/9768b836-6dac-497e-8365-380e700f7949" />
+<img width="564" height="468" alt="screenshot-2026-12-13_17-06-35" src="https://github.com/user-attachments/assets/7d99281b-bb6a-46c6-b748-6e672affe49e" />
+
 
 <img width="418" height="441" alt="screenshot-2026-12-13_17-03-34" src="https://github.com/user-attachments/assets/b787a061-3af0-4509-bb2b-8b711b247eec" />
 
