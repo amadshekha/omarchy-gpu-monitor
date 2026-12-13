@@ -3,6 +3,8 @@
 An [Omarchy Linux ](https://omarchy.org) shell bar widget for tracking GPU utilization, temperature, VRAM, power, clocks, and active GPU workloads during AI model training, gaming, and other GPU-bound tasks.
 
 ![GPU Monitor preview](preview.png)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/24abb9c6-7223-4d5c-bf47-311810ec1cfe" />
+
 
 ## Features
 
