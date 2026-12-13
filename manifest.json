@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "amad.gpu-monitor",
+  "name": "GPU Monitor",
+  "version": "1.0.0",
+  "author": "amad",
+  "license": "MIT",
+  "description": "Live GPU utilization, temperature, VRAM, power, and active processes for AI training, gaming, and GPU-bound workloads.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "GPU Monitor",
+    "description": "Live GPU load, temperature, VRAM, and active processes",
+    "category": "System",
+    "aliases": [
+      "gpu",
+      "nvidia",
+      "amd",
+      "vram",
+      "temperature"
+    ],
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "pollIntervalMs": 2000,
+      "temperatureUnit": "C",
+      "warnTempC": 75,
+      "hotTempC": 85,
+      "showVramInBar": false,
+      "historySamples": 40
+    },
+    "schema": [
+      {
+        "key": "pollIntervalMs",
+        "type": "enum",
+        "label": "Update interval",
+        "options": [1000, 2000, 5000],
+        "defaultValue": 2000
+      },
+      {
+        "key": "temperatureUnit",
+        "type": "enum",
+        "label": "Temperature unit",
+        "options": ["C", "F"],
+        "defaultValue": "C"
+      },
+      {
+        "key": "warnTempC",
+        "type": "integer",
+        "label": "Warm temperature threshold (°C)",
+        "min": 50,
+        "max": 95,
+        "step": 1,
+        "defaultValue": 75
+      },
+      {
+        "key": "hotTempC",
+        "type": "integer",
+        "label": "Hot temperature alert (°C)",
+        "min": 60,
+        "max": 105,
+        "step": 1,
+        "defaultValue": 85
+      },
+      {
+        "key": "showVramInBar",
+        "type": "boolean",
+        "label": "Show VRAM usage in bar",
+        "defaultValue": false
+      },
+      {
+        "key": "historySamples",
+        "type": "integer",
+        "label": "History samples",
+        "min": 20,
+        "max": 120,
+        "step": 10,
+        "defaultValue": 40
+      }
+    ]
+  }
+}
