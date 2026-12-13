@@ -1,6 +1,6 @@
 # GPU Monitor (`amad.gpu-monitor`)
 
-An [Omarchy](https://omarchy.org) shell bar widget for tracking GPU utilization, temperature, VRAM, power, clocks, and active GPU workloads during AI model training, gaming, and other GPU-bound tasks.
+An [Omarchy Linux ](https://omarchy.org) shell bar widget for tracking GPU utilization, temperature, VRAM, power, clocks, and active GPU workloads during AI model training, gaming, and other GPU-bound tasks.
 
 ![GPU Monitor preview](preview.png)
 
